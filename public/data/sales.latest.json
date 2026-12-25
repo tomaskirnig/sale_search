@@ -1,7 +1,3270 @@
 {
-  "updatedAt": "2026-12-24T11:01:22.269Z",
-  "count": 10,
+  "updatedAt": "2026-12-25T11:12:26.242Z",
+  "count": 200,
   "items": [
+    {
+      "id": "billa-11728409",
+      "store": "billa",
+      "title": "Syr Hermelin Sedlcansky",
+      "category": "dairy_eggs",
+      "originalPrice": 47.4,
+      "salePrice": 28.9,
+      "discountPercentage": 39,
+      "unitPrice": {
+        "price": 28.901,
+        "unit": "100g",
+        "formatted": "28,90 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-hermelin-sedlcansky_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720669",
+      "store": "kaufland",
+      "title": "Syr Eidam 30 K Jarmark",
+      "category": "dairy_eggs",
+      "salePrice": 9.9,
+      "unitPrice": {
+        "price": 9.901,
+        "unit": "100g",
+        "formatted": "9,90 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-eidam-30-k-jarmark_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721011",
+      "store": "kaufland",
+      "title": "Syr Mascarpone K Classic",
+      "category": "dairy_eggs",
+      "salePrice": 34.9,
+      "unitPrice": {
+        "price": 13.961,
+        "unit": "100g",
+        "formatted": "13,96 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-mascarpone-k-classic_170_340.jpg"
+    },
+    {
+      "id": "lidl-11747720",
+      "store": "lidl",
+      "title": "Syr Eidam Pilos",
+      "category": "dairy_eggs",
+      "originalPrice": 19.8,
+      "salePrice": 12.9,
+      "discountPercentage": 35,
+      "unitPrice": {
+        "price": 12.901,
+        "unit": "100g",
+        "formatted": "12,90 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-eidam-pilos_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721182",
+      "store": "kaufland",
+      "title": "Mleko Trvanlive Pragolaktos 15 Polotucne",
+      "category": "dairy_eggs",
+      "salePrice": 9.9,
+      "unitPrice": {
+        "price": 9.901,
+        "unit": "l",
+        "formatted": "9,90 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Kaufland Card",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/mleko-trvanlive-pragolaktos-15-polotucne_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721179",
+      "store": "kaufland",
+      "title": "Mleko Trvanlive Pragolaktos 15 Polotucne",
+      "category": "dairy_eggs",
+      "salePrice": 10.9,
+      "unitPrice": {
+        "price": 10.901,
+        "unit": "l",
+        "formatted": "10,90 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/mleko-trvanlive-pragolaktos-15-polotucne_170_340.jpg"
+    },
+    {
+      "id": "penny-11735432",
+      "store": "penny",
+      "title": "Maslo",
+      "category": "dairy_eggs",
+      "salePrice": 24.9,
+      "unitPrice": {
+        "price": 9.961,
+        "unit": "100g",
+        "formatted": "9,96 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/maslo_170_340.jpg"
+    },
+    {
+      "id": "billa-11728619",
+      "store": "billa",
+      "title": "Mleko Trvanlive Mlekarna Kunin 15 Polotucne",
+      "category": "dairy_eggs",
+      "originalPrice": 24.8,
+      "salePrice": 9.9,
+      "discountPercentage": 60,
+      "unitPrice": {
+        "price": 9.901,
+        "unit": "l",
+        "formatted": "9,90 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/mleko-trvanlive-mlekarna-kunin-15-polotucne_170_340.jpg"
+    },
+    {
+      "id": "penny-11736116",
+      "store": "penny",
+      "title": "Bily Jogurt Selsky Hollandia",
+      "category": "dairy_eggs",
+      "originalPrice": 29.6,
+      "salePrice": 16.9,
+      "discountPercentage": 43,
+      "unitPrice": {
+        "price": 3.381,
+        "unit": "100g",
+        "formatted": "3,38 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/bily-jogurt-selsky-hollandia_170_340.jpg"
+    },
+    {
+      "id": "penny-11735360",
+      "store": "penny",
+      "title": "Syr Hermelin Kral Syru",
+      "category": "dairy_eggs",
+      "originalPrice": 56.4,
+      "salePrice": 29.9,
+      "discountPercentage": 47,
+      "unitPrice": {
+        "price": 24.921,
+        "unit": "100g",
+        "formatted": "24,92 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-hermelin-kral-syru_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720675",
+      "store": "kaufland",
+      "title": "Syr Hermelin Kral Syru",
+      "category": "dairy_eggs",
+      "salePrice": 29.9,
+      "unitPrice": {
+        "price": 24.921,
+        "unit": "100g",
+        "formatted": "24,92 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-hermelin-kral-syru_170_340.jpg"
+    },
+    {
+      "id": "billa-11734403",
+      "store": "billa",
+      "title": "Margarin Flora",
+      "category": "dairy_eggs",
+      "originalPrice": 197.4,
+      "salePrice": 84.9,
+      "discountPercentage": 57,
+      "unitPrice": {
+        "price": 8.491,
+        "unit": "100g",
+        "formatted": "8,49 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/margarin-flora_170_340.jpg"
+    },
+    {
+      "id": "billa-11734415",
+      "store": "billa",
+      "title": "Syr Tvaruzky Olomoucke A W",
+      "category": "dairy_eggs",
+      "originalPrice": 39.6,
+      "salePrice": 26.9,
+      "discountPercentage": 32,
+      "unitPrice": {
+        "price": 26.901,
+        "unit": "100g",
+        "formatted": "26,90 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-tvaruzky-olomoucke-a-w_170_340.jpg"
+    },
+    {
+      "id": "tesco-11645420",
+      "store": "tesco",
+      "title": "Smetana Ke Slehani Mlekarna Kunin 31",
+      "category": "dairy_eggs",
+      "originalPrice": 36.6,
+      "salePrice": 24.9,
+      "discountPercentage": 32,
+      "unitPrice": {
+        "price": 12.451,
+        "unit": "100g",
+        "formatted": "12,45 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/smetana-ke-slehani-mlekarna-kunin-31_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722790",
+      "store": "kaufland",
+      "title": "Margarin Classic Rama",
+      "category": "dairy_eggs",
+      "salePrice": 89.9,
+      "unitPrice": {
+        "price": 9.461,
+        "unit": "100g",
+        "formatted": "9,46 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/margarin-classic-rama_170_340.jpg"
+    },
+    {
+      "id": "billa-11734466",
+      "store": "billa",
+      "title": "Bily Jogurt Recky 0 Milko",
+      "category": "dairy_eggs",
+      "originalPrice": 118.5,
+      "salePrice": 69.9,
+      "discountPercentage": 41,
+      "unitPrice": {
+        "price": 6.991,
+        "unit": "100g",
+        "formatted": "6,99 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/bily-jogurt-recky-0-milko_170_340.jpg"
+    },
+    {
+      "id": "penny-11735393",
+      "store": "penny",
+      "title": "Bily Jogurt Recky 0 Milko",
+      "category": "dairy_eggs",
+      "originalPrice": 22.6,
+      "salePrice": 14.9,
+      "discountPercentage": 34,
+      "unitPrice": {
+        "price": 10.641,
+        "unit": "100g",
+        "formatted": "10,64 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/bily-jogurt-recky-0-milko_170_340.jpg"
+    },
+    {
+      "id": "tesco-11534540",
+      "store": "tesco",
+      "title": "Mleko Kondenzovane Salko Tatra",
+      "category": "dairy_eggs",
+      "originalPrice": 74.8,
+      "salePrice": 44.9,
+      "discountPercentage": 40,
+      "unitPrice": {
+        "price": 11.311,
+        "unit": "100g",
+        "formatted": "11,31 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/mleko-kondenzovane-salko-tatra_170_340.jpg"
+    },
+    {
+      "id": "tesco-11645498",
+      "store": "tesco",
+      "title": "Syr Mozzarella Galbani",
+      "category": "dairy_eggs",
+      "originalPrice": 41.8,
+      "salePrice": 25.9,
+      "discountPercentage": 38,
+      "unitPrice": {
+        "price": 20.721,
+        "unit": "100g",
+        "formatted": "20,72 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-mozzarella-galbani_170_340.jpg"
+    },
+    {
+      "id": "billa-11734433",
+      "store": "billa",
+      "title": "Syr Mozzarella Galbani",
+      "category": "dairy_eggs",
+      "originalPrice": 40.8,
+      "salePrice": 26.9,
+      "discountPercentage": 34,
+      "unitPrice": {
+        "price": 21.521,
+        "unit": "100g",
+        "formatted": "21,52 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-mozzarella-galbani_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722343",
+      "store": "kaufland",
+      "title": "Teleci Rizky Z Kyty K Purland",
+      "category": "meat_fish",
+      "salePrice": 189.9,
+      "unitPrice": {
+        "price": 791.251,
+        "unit": "kg",
+        "formatted": "791,25 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/teleci-rizky-z-kyty-k-purland_170_340.jpg"
+    },
+    {
+      "id": "lidl-11747768",
+      "store": "lidl",
+      "title": "Hovezi Tatarak",
+      "category": "meat_fish",
+      "salePrice": 89.9,
+      "unitPrice": {
+        "price": 299.671,
+        "unit": "kg",
+        "formatted": "299,67 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/hovezi-tatarak_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722337",
+      "store": "kaufland",
+      "title": "Hovezi Steak Wagyu Baumann",
+      "category": "meat_fish",
+      "salePrice": 99.9,
+      "unitPrice": {
+        "price": 999.001,
+        "unit": "kg",
+        "formatted": "999,00 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/hovezi-steak-wagyu-baumann_170_340.jpg"
+    },
+    {
+      "id": "lidl-11725184",
+      "store": "lidl",
+      "title": "Veprova Krkovice Bez Kosti",
+      "category": "meat_fish",
+      "salePrice": 74.9,
+      "unitPrice": {
+        "price": 74.901,
+        "unit": "kg",
+        "formatted": "74,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/veprova-krkovice-bez-kosti_170_340.jpg"
+    },
+    {
+      "id": "billa-11728352",
+      "store": "billa",
+      "title": "Salam Fuet Iberico Premium Billa",
+      "category": "meat_fish",
+      "originalPrice": 68.8,
+      "salePrice": 39.9,
+      "discountPercentage": 42,
+      "unitPrice": {
+        "price": 26.601,
+        "unit": "100g",
+        "formatted": "26,60 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/salam-fuet-iberico-premium-billa_170_340.jpg"
+    },
+    {
+      "id": "billa-11728412",
+      "store": "billa",
+      "title": "Anglicka Slanina Special",
+      "category": "meat_fish",
+      "originalPrice": 24.9,
+      "salePrice": 19.9,
+      "discountPercentage": 20,
+      "unitPrice": {
+        "price": 19.901,
+        "unit": "100g",
+        "formatted": "19,90 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/anglicka-slanina-special_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722352",
+      "store": "kaufland",
+      "title": "Veprova Krkovice Bez Kosti K Mistri Od Fochu Z Modletic",
+      "category": "meat_fish",
+      "salePrice": 92.9,
+      "unitPrice": {
+        "price": 92.901,
+        "unit": "kg",
+        "formatted": "92,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/veprova-krkovice-bez-kosti-k-mistri-od-fochu-z-modletic_170_340.jpg"
+    },
+    {
+      "id": "billa-11728421",
+      "store": "billa",
+      "title": "Kureci Prsni Rizky",
+      "category": "meat_fish",
+      "originalPrice": 219.3,
+      "salePrice": 89.9,
+      "discountPercentage": 59,
+      "unitPrice": {
+        "price": 89.901,
+        "unit": "kg",
+        "formatted": "89,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kureci-prsni-rizky_170_340.jpg"
+    },
+    {
+      "id": "billa-11728418",
+      "store": "billa",
+      "title": "Veprova Kyta Bez Kosti",
+      "category": "meat_fish",
+      "originalPrice": 157.6,
+      "salePrice": 59.9,
+      "discountPercentage": 62,
+      "unitPrice": {
+        "price": 59.901,
+        "unit": "kg",
+        "formatted": "59,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/veprova-kyta-bez-kosti_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720666",
+      "store": "kaufland",
+      "title": "Sunka Vyberova Bohemia Beskydske Uzeniny Chodura",
+      "category": "meat_fish",
+      "salePrice": 15.9,
+      "unitPrice": {
+        "price": 15.901,
+        "unit": "100g",
+        "formatted": "15,90 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/sunka-vyberova-bohemia-beskydske-uzeniny-chodura_170_340.jpg"
+    },
+    {
+      "id": "billa-11728622",
+      "store": "billa",
+      "title": "Kabanos Exclusive Snack T Tarczynski",
+      "category": "meat_fish",
+      "originalPrice": 67.1,
+      "salePrice": 36.9,
+      "discountPercentage": 45,
+      "unitPrice": {
+        "price": 30.751,
+        "unit": "100g",
+        "formatted": "30,75 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kabanos-exclusive-snack-t-tarczynski_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722334",
+      "store": "kaufland",
+      "title": "Vinna Klobasa K Mistri Od Fochu Z Modletic",
+      "category": "meat_fish",
+      "salePrice": 109.9,
+      "unitPrice": {
+        "price": 10.991,
+        "unit": "100g",
+        "formatted": "10,99 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/vinna-klobasa-k-mistri-od-fochu-z-modletic_170_340.jpg"
+    },
+    {
+      "id": "penny-11735990",
+      "store": "penny",
+      "title": "Kure",
+      "category": "meat_fish",
+      "originalPrice": 89.4,
+      "salePrice": 59.9,
+      "discountPercentage": 33,
+      "unitPrice": {
+        "price": 59.901,
+        "unit": "kg",
+        "formatted": "59,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kure_170_340.jpg"
+    },
+    {
+      "id": "penny-11735438",
+      "store": "penny",
+      "title": "Veprova Plec Bez Kosti",
+      "category": "meat_fish",
+      "salePrice": 69.9,
+      "unitPrice": {
+        "price": 69.901,
+        "unit": "kg",
+        "formatted": "69,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/veprova-plec-bez-kosti_170_340.jpg"
+    },
+    {
+      "id": "lidl-11748335",
+      "store": "lidl",
+      "title": "Kureci Stehna",
+      "category": "meat_fish",
+      "salePrice": 74.9,
+      "unitPrice": {
+        "price": 74.901,
+        "unit": "kg",
+        "formatted": "74,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kureci-stehna_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722079",
+      "store": "kaufland",
+      "title": "Kureci Stehenni Rizky",
+      "category": "meat_fish",
+      "salePrice": 119.9,
+      "unitPrice": {
+        "price": 119.901,
+        "unit": "kg",
+        "formatted": "119,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kureci-stehenni-rizky_170_340.jpg"
+    },
+    {
+      "id": "penny-11736005",
+      "store": "penny",
+      "title": "Kruti Prsa",
+      "category": "meat_fish",
+      "salePrice": 179.9,
+      "unitPrice": {
+        "price": 179.901,
+        "unit": "kg",
+        "formatted": "179,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kruti-prsa_170_340.jpg"
+    },
+    {
+      "id": "lidl-11748329",
+      "store": "lidl",
+      "title": "Hovezi Kyta Zadni Bez Kosti",
+      "category": "meat_fish",
+      "salePrice": 299.9,
+      "unitPrice": {
+        "price": 299.901,
+        "unit": "kg",
+        "formatted": "299,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/hovezi-kyta-zadni-bez-kosti_170_340.jpg"
+    },
+    {
+      "id": "billa-11728337",
+      "store": "billa",
+      "title": "Bageta Francouzska",
+      "category": "bakery",
+      "originalPrice": 19.8,
+      "salePrice": 9.9,
+      "discountPercentage": 50,
+      "unitPrice": {
+        "price": 4.501,
+        "unit": "100g",
+        "formatted": "4,50 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/bageta-francouzska_170_340.jpg"
+    },
+    {
+      "id": "tesco-11533457",
+      "store": "tesco",
+      "title": "Croissant 7 Days",
+      "category": "bakery",
+      "originalPrice": 19.8,
+      "salePrice": 12.9,
+      "discountPercentage": 35,
+      "unitPrice": {
+        "price": 21.501,
+        "unit": "100g",
+        "formatted": "21,50 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/croissant-7-days_170_340.jpg"
+    },
+    {
+      "id": "tesco-11533115",
+      "store": "tesco",
+      "title": "Donut",
+      "category": "bakery",
+      "originalPrice": 14.8,
+      "salePrice": 9.9,
+      "discountPercentage": 33,
+      "unitPrice": {
+        "price": 17.681,
+        "unit": "100g",
+        "formatted": "17,68 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/donut_170_340.jpg"
+    },
+    {
+      "id": "billa-11533652",
+      "store": "billa",
+      "title": "Donut",
+      "category": "bakery",
+      "originalPrice": 15.8,
+      "salePrice": 10.9,
+      "discountPercentage": 31,
+      "unitPrice": {
+        "price": 19.461,
+        "unit": "100g",
+        "formatted": "19,46 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/donut_170_340.jpg"
+    },
+    {
+      "id": "billa-11533646",
+      "store": "billa",
+      "title": "Donut",
+      "category": "bakery",
+      "originalPrice": 19.9,
+      "salePrice": 16.9,
+      "discountPercentage": 15,
+      "unitPrice": {
+        "price": 22.531,
+        "unit": "100g",
+        "formatted": "22,53 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/donut_170_340.jpg"
+    },
+    {
+      "id": "tesco-11532950",
+      "store": "tesco",
+      "title": "Toustovy Chleb Sandwich Soft Olz",
+      "category": "bakery",
+      "originalPrice": 64.8,
+      "salePrice": 49.9,
+      "discountPercentage": 23,
+      "unitPrice": {
+        "price": 6.651,
+        "unit": "100g",
+        "formatted": "6,65 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/toustovy-chleb-sandwich-soft-olz_170_340.jpg"
+    },
+    {
+      "id": "billa-11728868",
+      "store": "billa",
+      "title": "Croissant",
+      "category": "bakery",
+      "originalPrice": 11.8,
+      "salePrice": 7.9,
+      "discountPercentage": 33,
+      "unitPrice": {
+        "price": 16.461,
+        "unit": "100g",
+        "formatted": "16,46 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/croissant_170_340.jpg"
+    },
+    {
+      "id": "tesco-11644637",
+      "store": "tesco",
+      "title": "Vanocka Oelz",
+      "category": "bakery",
+      "originalPrice": 69.3,
+      "salePrice": 49.9,
+      "discountPercentage": 28,
+      "unitPrice": {
+        "price": 9.981,
+        "unit": "100g",
+        "formatted": "9,98 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/vanocka-oelz_170_340.jpg"
+    },
+    {
+      "id": "tesco-11640866",
+      "store": "tesco",
+      "title": "Vanocka Oelz",
+      "category": "bakery",
+      "originalPrice": 69.3,
+      "salePrice": 49.9,
+      "discountPercentage": 28,
+      "unitPrice": {
+        "price": 9.981,
+        "unit": "100g",
+        "formatted": "9,98 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/vanocka-oelz_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722031",
+      "store": "kaufland",
+      "title": "Pletenec Plneny",
+      "category": "bakery",
+      "salePrice": 10.5,
+      "unitPrice": {
+        "price": 12.351,
+        "unit": "100g",
+        "formatted": "12,35 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pletenec-plneny_170_340.jpg"
+    },
+    {
+      "id": "penny-11735486",
+      "store": "penny",
+      "title": "Kornbageta",
+      "category": "bakery",
+      "originalPrice": 9.9,
+      "salePrice": 7.9,
+      "discountPercentage": 20,
+      "unitPrice": {
+        "price": 6.871,
+        "unit": "100g",
+        "formatted": "6,87 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kornbageta_170_340.jpg"
+    },
+    {
+      "id": "penny-11735501",
+      "store": "penny",
+      "title": "Chleb Drevorubecky",
+      "category": "bakery",
+      "originalPrice": 29.6,
+      "salePrice": 24.9,
+      "discountPercentage": 16,
+      "unitPrice": {
+        "price": 6.151,
+        "unit": "100g",
+        "formatted": "6,15 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chleb-drevorubecky_170_340.jpg"
+    },
+    {
+      "id": "lidl-11748398",
+      "store": "lidl",
+      "title": "Rolka Cokoladova",
+      "category": "bakery",
+      "originalPrice": 13.8,
+      "salePrice": 9.9,
+      "discountPercentage": 28,
+      "unitPrice": {
+        "price": 14.141,
+        "unit": "100g",
+        "formatted": "14,14 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/rolka-cokoladova_170_340.jpg"
+    },
+    {
+      "id": "lidl-11748395",
+      "store": "lidl",
+      "title": "Kaiserka Special",
+      "category": "bakery",
+      "originalPrice": 19.6,
+      "salePrice": 14.7,
+      "discountPercentage": 25,
+      "unitPrice": {
+        "price": 6.121,
+        "unit": "100g",
+        "formatted": "6,12 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kaiserka-special_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722034",
+      "store": "kaufland",
+      "title": "Vanocka Maslova",
+      "category": "bakery",
+      "salePrice": 39.9,
+      "unitPrice": {
+        "price": 9.971,
+        "unit": "100g",
+        "formatted": "9,97 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/vanocka-maslova_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720960",
+      "store": "kaufland",
+      "title": "Vanocka Maslova",
+      "category": "bakery",
+      "salePrice": 44.9,
+      "unitPrice": {
+        "price": 11.221,
+        "unit": "100g",
+        "formatted": "11,22 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/vanocka-maslova_170_340.jpg"
+    },
+    {
+      "id": "billa-11728376",
+      "store": "billa",
+      "title": "Avokado Billa Bonvia Premium",
+      "category": "fruits_vegetables",
+      "originalPrice": 49.8,
+      "salePrice": 29.9,
+      "discountPercentage": 40,
+      "unitPrice": {
+        "price": 29.901,
+        "unit": "100g",
+        "formatted": "29,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/avokado-billa-bonvia-premium_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720696",
+      "store": "kaufland",
+      "title": "Brambory Salatove K Jarmark",
+      "category": "fruits_vegetables",
+      "salePrice": 69.9,
+      "unitPrice": {
+        "price": 13.981,
+        "unit": "kg",
+        "formatted": "13,98 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/brambory-salatove-k-jarmark_170_340.jpg"
+    },
+    {
+      "id": "billa-11728355",
+      "store": "billa",
+      "title": "Jahody",
+      "category": "fruits_vegetables",
+      "originalPrice": 99.7,
+      "salePrice": 39.9,
+      "discountPercentage": 60,
+      "unitPrice": {
+        "price": 15.961,
+        "unit": "100g",
+        "formatted": "15,96 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/jahody_170_340.jpg"
+    },
+    {
+      "id": "lidl-11747738",
+      "store": "lidl",
+      "title": "Paprika Palermo",
+      "category": "fruits_vegetables",
+      "originalPrice": 68.8,
+      "salePrice": 39.9,
+      "discountPercentage": 42,
+      "unitPrice": {
+        "price": 79.801,
+        "unit": "kg",
+        "formatted": "79,80 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/paprika-palermo_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720681",
+      "store": "kaufland",
+      "title": "Mandarinky Klementinky",
+      "category": "fruits_vegetables",
+      "salePrice": 27.9,
+      "unitPrice": {
+        "price": 27.901,
+        "unit": "kg",
+        "formatted": "27,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/mandarinky-klementinky_170_340.jpg"
+    },
+    {
+      "id": "billa-11728361",
+      "store": "billa",
+      "title": "Hrozny Bile Bezsemenne",
+      "category": "fruits_vegetables",
+      "originalPrice": 69.1,
+      "salePrice": 44.9,
+      "discountPercentage": 35,
+      "unitPrice": {
+        "price": 89.801,
+        "unit": "kg",
+        "formatted": "89,80 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/hrozny-bile-bezsemenne_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721188",
+      "store": "kaufland",
+      "title": "Banany",
+      "category": "fruits_vegetables",
+      "salePrice": 19.9,
+      "unitPrice": {
+        "price": 19.901,
+        "unit": "kg",
+        "formatted": "19,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/banany_170_340.jpg"
+    },
+    {
+      "id": "penny-11735897",
+      "store": "penny",
+      "title": "Rajcata Cherry",
+      "category": "fruits_vegetables",
+      "salePrice": 12.9,
+      "unitPrice": {
+        "price": 129.001,
+        "unit": "kg",
+        "formatted": "129,00 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/rajcata-cherry_170_340.jpg"
+    },
+    {
+      "id": "penny-11735987",
+      "store": "penny",
+      "title": "Pomerance",
+      "category": "fruits_vegetables",
+      "originalPrice": 79.2,
+      "salePrice": 49.9,
+      "discountPercentage": 37,
+      "unitPrice": {
+        "price": 24.951,
+        "unit": "kg",
+        "formatted": "24,95 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pomerance_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720753",
+      "store": "kaufland",
+      "title": "Pomerance",
+      "category": "fruits_vegetables",
+      "salePrice": 29.9,
+      "unitPrice": {
+        "price": 29.901,
+        "unit": "kg",
+        "formatted": "29,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pomerance_170_340.jpg"
+    },
+    {
+      "id": "penny-11735924",
+      "store": "penny",
+      "title": "Okurka Salatova Hadovka",
+      "category": "fruits_vegetables",
+      "originalPrice": 24.9,
+      "salePrice": 16.9,
+      "discountPercentage": 32,
+      "unitPrice": {
+        "price": 16.901,
+        "unit": "100g",
+        "formatted": "16,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/okurka-salatova-hadovka_170_340.jpg"
+    },
+    {
+      "id": "billa-11734154",
+      "store": "billa",
+      "title": "Okurka Salatova Hadovka",
+      "category": "fruits_vegetables",
+      "originalPrice": 24.9,
+      "salePrice": 18.9,
+      "discountPercentage": 24,
+      "unitPrice": {
+        "price": 18.901,
+        "unit": "100g",
+        "formatted": "18,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/okurka-salatova-hadovka_170_340.jpg"
+    },
+    {
+      "id": "penny-11736746",
+      "store": "penny",
+      "title": "Avokado",
+      "category": "fruits_vegetables",
+      "originalPrice": 29.6,
+      "salePrice": 16.9,
+      "discountPercentage": 43,
+      "unitPrice": {
+        "price": 16.901,
+        "unit": "100g",
+        "formatted": "16,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/avokado_170_340.jpg"
+    },
+    {
+      "id": "lidl-11748014",
+      "store": "lidl",
+      "title": "Avokado",
+      "category": "fruits_vegetables",
+      "originalPrice": 34.3,
+      "salePrice": 19.9,
+      "discountPercentage": 42,
+      "unitPrice": {
+        "price": 19.901,
+        "unit": "100g",
+        "formatted": "19,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/avokado_170_340.jpg"
+    },
+    {
+      "id": "lidl-11725187",
+      "store": "lidl",
+      "title": "Avokado",
+      "category": "fruits_vegetables",
+      "originalPrice": 34.3,
+      "salePrice": 19.9,
+      "discountPercentage": 42,
+      "unitPrice": {
+        "price": 19.901,
+        "unit": "100g",
+        "formatted": "19,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/avokado_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722958",
+      "store": "kaufland",
+      "title": "Avokado",
+      "category": "fruits_vegetables",
+      "salePrice": 79.9,
+      "unitPrice": {
+        "price": 79.901,
+        "unit": "100g",
+        "formatted": "79,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/avokado_170_340.jpg"
+    },
+    {
+      "id": "penny-11735963",
+      "store": "penny",
+      "title": "Mandarinky",
+      "category": "fruits_vegetables",
+      "originalPrice": 49.9,
+      "salePrice": 34.9,
+      "discountPercentage": 30,
+      "unitPrice": {
+        "price": 34.901,
+        "unit": "kg",
+        "formatted": "34,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/mandarinky_170_340.jpg"
+    },
+    {
+      "id": "penny-11735954",
+      "store": "penny",
+      "title": "Citrony",
+      "category": "fruits_vegetables",
+      "originalPrice": 59.8,
+      "salePrice": 29.9,
+      "discountPercentage": 50,
+      "unitPrice": {
+        "price": 29.901,
+        "unit": "kg",
+        "formatted": "29,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/citrony_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720756",
+      "store": "kaufland",
+      "title": "Citrony",
+      "category": "fruits_vegetables",
+      "salePrice": 21.9,
+      "unitPrice": {
+        "price": 43.801,
+        "unit": "kg",
+        "formatted": "43,80 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/citrony_170_340.jpg"
+    },
+    {
+      "id": "penny-11735930",
+      "store": "penny",
+      "title": "Brambory Konzumni Pozdni",
+      "category": "fruits_vegetables",
+      "originalPrice": 49.9,
+      "salePrice": 34.9,
+      "discountPercentage": 30,
+      "unitPrice": {
+        "price": 17.451,
+        "unit": "kg",
+        "formatted": "17,45 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/brambory-konzumni-pozdni_170_340.jpg"
+    },
+    {
+      "id": "penny-11735927",
+      "store": "penny",
+      "title": "Salat Ledovy",
+      "category": "fruits_vegetables",
+      "originalPrice": 34.8,
+      "salePrice": 21.9,
+      "discountPercentage": 37,
+      "unitPrice": {
+        "price": 21.901,
+        "unit": "100g",
+        "formatted": "21,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/salat-ledovy_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720810",
+      "store": "kaufland",
+      "title": "Salat Ledovy",
+      "category": "fruits_vegetables",
+      "originalPrice": 34.8,
+      "salePrice": 21.9,
+      "discountPercentage": 37,
+      "unitPrice": {
+        "price": 21.901,
+        "unit": "100g",
+        "formatted": "21,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/salat-ledovy_170_340.jpg"
+    },
+    {
+      "id": "penny-11735903",
+      "store": "penny",
+      "title": "Mrkev",
+      "category": "fruits_vegetables",
+      "salePrice": 14.9,
+      "unitPrice": {
+        "price": 14.901,
+        "unit": "kg",
+        "formatted": "14,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/mrkev_170_340.jpg"
+    },
+    {
+      "id": "billa-11734130",
+      "store": "billa",
+      "title": "Ananas",
+      "category": "fruits_vegetables",
+      "originalPrice": 49.9,
+      "salePrice": 39.9,
+      "discountPercentage": 20,
+      "unitPrice": {
+        "price": 39.901,
+        "unit": "kg",
+        "formatted": "39,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/ananas_170_340.jpg"
+    },
+    {
+      "id": "billa-11734133",
+      "store": "billa",
+      "title": "Ananas",
+      "category": "fruits_vegetables",
+      "salePrice": 44.9,
+      "unitPrice": {
+        "price": 44.901,
+        "unit": "kg",
+        "formatted": "44,90 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/ananas_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11725847",
+      "store": "kaufland",
+      "title": "Pomelo",
+      "category": "fruits_vegetables",
+      "salePrice": 29.9,
+      "unitPrice": {
+        "price": 29.901,
+        "unit": "100g",
+        "formatted": "29,90 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pomelo_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721149",
+      "store": "kaufland",
+      "title": "Instantni Kavy Davidoff",
+      "category": "beverages",
+      "salePrice": 129.9,
+      "unitPrice": {
+        "price": 129.901,
+        "unit": "100g",
+        "formatted": "129,90 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Kaufland Card",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kavy-davidoff_170_340.jpg"
+    },
+    {
+      "id": "billa-11728520",
+      "store": "billa",
+      "title": "Instantni Kavy Davidoff",
+      "category": "beverages",
+      "salePrice": 129.9,
+      "unitPrice": {
+        "price": 144.331,
+        "unit": "100g",
+        "formatted": "144,33 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kavy-davidoff_170_340.jpg"
+    },
+    {
+      "id": "lidl-11747753",
+      "store": "lidl",
+      "title": "Limonada Coca Cola Zero",
+      "category": "beverages",
+      "salePrice": 31.9,
+      "unitPrice": {
+        "price": 15.951,
+        "unit": "l",
+        "formatted": "15,95 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/limonada-coca-cola-zero_170_340.jpg"
+    },
+    {
+      "id": "billa-11728526",
+      "store": "billa",
+      "title": "Kofola",
+      "category": "beverages",
+      "salePrice": 19.9,
+      "unitPrice": {
+        "price": 9.951,
+        "unit": "l",
+        "formatted": "9,95 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kofola_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721065",
+      "store": "kaufland",
+      "title": "Kofola",
+      "category": "beverages",
+      "salePrice": 89.9,
+      "unitPrice": {
+        "price": 9.991,
+        "unit": "l",
+        "formatted": "9,99 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kofola_170_340.jpg"
+    },
+    {
+      "id": "billa-11599640",
+      "store": "billa",
+      "title": "Energeticky Napoj Red Bull",
+      "category": "beverages",
+      "salePrice": 109.9,
+      "unitPrice": {
+        "price": 109.901,
+        "unit": "l",
+        "formatted": "109,90 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/energeticky-napoj-red-bull_170_340.jpg"
+    },
+    {
+      "id": "albert-11719913",
+      "store": "albert",
+      "title": "Instantni Kava Jacobs Velvet",
+      "category": "beverages",
+      "originalPrice": 188.3,
+      "salePrice": 129.9,
+      "discountPercentage": 31,
+      "unitPrice": {
+        "price": 72.171,
+        "unit": "100g",
+        "formatted": "72,17 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Můj Albert",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-jacobs-velvet_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721218",
+      "store": "kaufland",
+      "title": "Instantni Kava Jacobs Velvet",
+      "category": "beverages",
+      "salePrice": 189.9,
+      "unitPrice": {
+        "price": 63.301,
+        "unit": "100g",
+        "formatted": "63,30 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-jacobs-velvet_170_340.jpg"
+    },
+    {
+      "id": "albert-11681834",
+      "store": "albert",
+      "title": "Instantni Kava Jacobs Velvet",
+      "category": "beverages",
+      "originalPrice": 188.3,
+      "salePrice": 129.9,
+      "discountPercentage": 31,
+      "unitPrice": {
+        "price": 72.171,
+        "unit": "100g",
+        "formatted": "72,17 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Můj Albert",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-jacobs-velvet_170_340.jpg"
+    },
+    {
+      "id": "albert-11719907",
+      "store": "albert",
+      "title": "Instantni Kava Jacobs Velvet",
+      "category": "beverages",
+      "originalPrice": 186.5,
+      "salePrice": 139.9,
+      "discountPercentage": 25,
+      "unitPrice": {
+        "price": 77.721,
+        "unit": "100g",
+        "formatted": "77,72 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-jacobs-velvet_170_340.jpg"
+    },
+    {
+      "id": "albert-11681843",
+      "store": "albert",
+      "title": "Instantni Kava Jacobs Velvet",
+      "category": "beverages",
+      "originalPrice": 186.5,
+      "salePrice": 139.9,
+      "discountPercentage": 25,
+      "unitPrice": {
+        "price": 77.721,
+        "unit": "100g",
+        "formatted": "77,72 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-jacobs-velvet_170_340.jpg"
+    },
+    {
+      "id": "billa-11728916",
+      "store": "billa",
+      "title": "Instantni Kava Nescafe Classic",
+      "category": "beverages",
+      "salePrice": 99.9,
+      "unitPrice": {
+        "price": 66.601,
+        "unit": "100g",
+        "formatted": "66,60 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-nescafe-classic_170_340.jpg"
+    },
+    {
+      "id": "penny-11736512",
+      "store": "penny",
+      "title": "Instantni Kava Nescafe Classic",
+      "category": "beverages",
+      "originalPrice": 237.1,
+      "salePrice": 139.9,
+      "discountPercentage": 41,
+      "unitPrice": {
+        "price": 69.951,
+        "unit": "100g",
+        "formatted": "69,95 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-nescafe-classic_170_340.jpg"
+    },
+    {
+      "id": "billa-11734934",
+      "store": "billa",
+      "title": "Instantni Kava Nescafe Classic",
+      "category": "beverages",
+      "salePrice": 139.9,
+      "unitPrice": {
+        "price": 77.721,
+        "unit": "100g",
+        "formatted": "77,72 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-nescafe-classic_170_340.jpg"
+    },
+    {
+      "id": "tesco-11691404",
+      "store": "tesco",
+      "title": "Kapsle Dolce Gusto Nescafe",
+      "category": "beverages",
+      "originalPrice": 149.9,
+      "salePrice": 119.9,
+      "discountPercentage": 20,
+      "unitPrice": {
+        "price": 7.491,
+        "unit": "100g",
+        "formatted": "7,49 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kapsle-dolce-gusto-nescafe_170_340.jpg"
+    },
+    {
+      "id": "billa-11734946",
+      "store": "billa",
+      "title": "Kapsle Dolce Gusto Nescafe",
+      "category": "beverages",
+      "salePrice": 119.9,
+      "unitPrice": {
+        "price": 7.491,
+        "unit": "100g",
+        "formatted": "7,49 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kapsle-dolce-gusto-nescafe_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722520",
+      "store": "kaufland",
+      "title": "Kapsle Dolce Gusto Nescafe",
+      "category": "beverages",
+      "salePrice": 119.9,
+      "unitPrice": {
+        "price": 7.491,
+        "unit": "100g",
+        "formatted": "7,49 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kapsle-dolce-gusto-nescafe_170_340.jpg"
+    },
+    {
+      "id": "tesco-11675156",
+      "store": "tesco",
+      "title": "Kapsle Dolce Gusto Nescafe",
+      "category": "beverages",
+      "originalPrice": 149.9,
+      "salePrice": 119.9,
+      "discountPercentage": 20,
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kapsle-dolce-gusto-nescafe_170_340.jpg"
+    },
+    {
+      "id": "tesco-11691182",
+      "store": "tesco",
+      "title": "Instantni Kakao Granko Orion",
+      "category": "beverages",
+      "originalPrice": 181.6,
+      "salePrice": 99.9,
+      "discountPercentage": 45,
+      "unitPrice": {
+        "price": 24.981,
+        "unit": "100g",
+        "formatted": "24,98 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kakao-granko-orion_170_340.jpg"
+    },
+    {
+      "id": "penny-11736680",
+      "store": "penny",
+      "title": "Instantni Kakao Granko Orion",
+      "category": "beverages",
+      "originalPrice": 69.3,
+      "salePrice": 49.9,
+      "discountPercentage": 28,
+      "unitPrice": {
+        "price": 24.951,
+        "unit": "100g",
+        "formatted": "24,95 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kakao-granko-orion_170_340.jpg"
+    },
+    {
+      "id": "penny-11736635",
+      "store": "penny",
+      "title": "Mleta Kava Standard Jihlavanka",
+      "category": "beverages",
+      "originalPrice": 108.5,
+      "salePrice": 49.9,
+      "discountPercentage": 54,
+      "unitPrice": {
+        "price": 33.271,
+        "unit": "100g",
+        "formatted": "33,27 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/mleta-kava-standard-jihlavanka_170_340.jpg"
+    },
+    {
+      "id": "penny-11736701",
+      "store": "penny",
+      "title": "Prirodni Voda Magnesia",
+      "category": "beverages",
+      "originalPrice": 18.9,
+      "salePrice": 14.9,
+      "discountPercentage": 21,
+      "unitPrice": {
+        "price": 9.931,
+        "unit": "l",
+        "formatted": "9,93 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/prirodni-voda-magnesia_170_340.jpg"
+    },
+    {
+      "id": "albert-11405556",
+      "store": "albert",
+      "title": "Limonada Pepsi",
+      "category": "beverages",
+      "originalPrice": 46.7,
+      "salePrice": 29.9,
+      "discountPercentage": 36,
+      "unitPrice": {
+        "price": 13.291,
+        "unit": "l",
+        "formatted": "13,29 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/limonada-pepsi_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720651",
+      "store": "kaufland",
+      "title": "Limonada Pepsi",
+      "category": "beverages",
+      "salePrice": 19.9,
+      "unitPrice": {
+        "price": 9.951,
+        "unit": "l",
+        "formatted": "9,95 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/limonada-pepsi_170_340.jpg"
+    },
+    {
+      "id": "penny-11735462",
+      "store": "penny",
+      "title": "Limonada Pepsi",
+      "category": "beverages",
+      "originalPrice": 29.7,
+      "salePrice": 22.9,
+      "discountPercentage": 23,
+      "unitPrice": {
+        "price": 15.271,
+        "unit": "l",
+        "formatted": "15,27 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/limonada-pepsi_170_340.jpg"
+    },
+    {
+      "id": "billa-11733452",
+      "store": "billa",
+      "title": "Limonada Pepsi",
+      "category": "beverages",
+      "salePrice": 24.9,
+      "unitPrice": {
+        "price": 16.601,
+        "unit": "l",
+        "formatted": "16,60 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/limonada-pepsi_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721971",
+      "store": "kaufland",
+      "title": "Limonada Pepsi",
+      "category": "beverages",
+      "salePrice": 14.9,
+      "unitPrice": {
+        "price": 29.801,
+        "unit": "l",
+        "formatted": "29,80 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/limonada-pepsi_170_340.jpg"
+    },
+    {
+      "id": "tesco-11649557",
+      "store": "tesco",
+      "title": "Sirup Yo",
+      "category": "beverages",
+      "originalPrice": 92.2,
+      "salePrice": 59.9,
+      "discountPercentage": 35,
+      "unitPrice": {
+        "price": 85.571,
+        "unit": "l",
+        "formatted": "85,57 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/sirup-yo_170_340.jpg"
+    },
+    {
+      "id": "penny-11736875",
+      "store": "penny",
+      "title": "Sirup Yo",
+      "category": "beverages",
+      "originalPrice": 89.1,
+      "salePrice": 49.9,
+      "discountPercentage": 44,
+      "unitPrice": {
+        "price": 71.291,
+        "unit": "l",
+        "formatted": "71,29 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/sirup-yo_170_340.jpg"
+    },
+    {
+      "id": "lidl-11749754",
+      "store": "lidl",
+      "title": "Dzus Relax",
+      "category": "beverages",
+      "originalPrice": 59.8,
+      "salePrice": 29.9,
+      "discountPercentage": 50,
+      "unitPrice": {
+        "price": 29.901,
+        "unit": "l",
+        "formatted": "29,90 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/dzus-relax_170_340.jpg"
+    },
+    {
+      "id": "billa-11599517",
+      "store": "billa",
+      "title": "Dzus Relax",
+      "category": "beverages",
+      "salePrice": 29.9,
+      "unitPrice": {
+        "price": 29.901,
+        "unit": "l",
+        "formatted": "29,90 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/dzus-relax_170_340.jpg"
+    },
+    {
+      "id": "tesco-11649548",
+      "store": "tesco",
+      "title": "Sirup Jupi",
+      "category": "beverages",
+      "originalPrice": 49.8,
+      "salePrice": 32.9,
+      "discountPercentage": 34,
+      "unitPrice": {
+        "price": 47.001,
+        "unit": "l",
+        "formatted": "47,00 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/sirup-jupi_170_340.jpg"
+    },
+    {
+      "id": "penny-11736518",
+      "store": "penny",
+      "title": "Instantni Kava Nescafe Classic Crema",
+      "category": "beverages",
+      "originalPrice": 237.1,
+      "salePrice": 139.9,
+      "discountPercentage": 41,
+      "unitPrice": {
+        "price": 69.951,
+        "unit": "100g",
+        "formatted": "69,95 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-nescafe-classic-crema_170_340.jpg"
+    },
+    {
+      "id": "albert-11719118",
+      "store": "albert",
+      "title": "Instantni Kava Jacobs Kronung",
+      "category": "beverages",
+      "originalPrice": 288.7,
+      "salePrice": 179,
+      "discountPercentage": 38,
+      "unitPrice": {
+        "price": 89.501,
+        "unit": "100g",
+        "formatted": "89,50 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-jacobs-kronung_170_340.jpg"
+    },
+    {
+      "id": "albert-11684741",
+      "store": "albert",
+      "title": "Instantni Kava Jacobs Kronung",
+      "category": "beverages",
+      "originalPrice": 288.7,
+      "salePrice": 179,
+      "discountPercentage": 38,
+      "unitPrice": {
+        "price": 89.501,
+        "unit": "100g",
+        "formatted": "89,50 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-jacobs-kronung_170_340.jpg"
+    },
+    {
+      "id": "billa-11599205",
+      "store": "billa",
+      "title": "Instantni Kava Jacobs Kronung",
+      "category": "beverages",
+      "salePrice": 179.9,
+      "unitPrice": {
+        "price": 89.951,
+        "unit": "100g",
+        "formatted": "89,95 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-jacobs-kronung_170_340.jpg"
+    },
+    {
+      "id": "penny-11736524",
+      "store": "penny",
+      "title": "Instantni Kava Jacobs Kronung",
+      "category": "beverages",
+      "salePrice": 189.9,
+      "unitPrice": {
+        "price": 94.951,
+        "unit": "100g",
+        "formatted": "94,95 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/instantni-kava-jacobs-kronung_170_340.jpg"
+    },
+    {
+      "id": "penny-11736728",
+      "store": "penny",
+      "title": "Ochucena Voda Dobra Voda",
+      "category": "beverages",
+      "salePrice": 11.9,
+      "unitPrice": {
+        "price": 7.931,
+        "unit": "l",
+        "formatted": "7,93 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/ochucena-voda-dobra-voda_170_340.jpg"
+    },
+    {
+      "id": "tesco-11647229",
+      "store": "tesco",
+      "title": "Energeticky Napoj Monster Energy",
+      "category": "beverages",
+      "originalPrice": 42.7,
+      "salePrice": 32.9,
+      "discountPercentage": 23,
+      "unitPrice": {
+        "price": 65.801,
+        "unit": "l",
+        "formatted": "65,80 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/energeticky-napoj-monster-energy_170_340.jpg"
+    },
+    {
+      "id": "billa-11733413",
+      "store": "billa",
+      "title": "Energeticky Napoj Monster Energy",
+      "category": "beverages",
+      "salePrice": 32.9,
+      "unitPrice": {
+        "price": 65.801,
+        "unit": "l",
+        "formatted": "65,80 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/energeticky-napoj-monster-energy_170_340.jpg"
+    },
+    {
+      "id": "billa-11599586",
+      "store": "billa",
+      "title": "Energeticky Napoj Monster Energy",
+      "category": "beverages",
+      "salePrice": 32.9,
+      "unitPrice": {
+        "price": 65.801,
+        "unit": "l",
+        "formatted": "65,80 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/energeticky-napoj-monster-energy_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721134",
+      "store": "kaufland",
+      "title": "Bonboniera Lovelies Merci",
+      "category": "sweets_snacks",
+      "salePrice": 79.9,
+      "unitPrice": {
+        "price": 43.191,
+        "unit": "100g",
+        "formatted": "43,19 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Kaufland Card",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/bonboniera-lovelies-merci_170_340.jpg"
+    },
+    {
+      "id": "tesco-11646215",
+      "store": "tesco",
+      "title": "Cokolada Milka",
+      "category": "sweets_snacks",
+      "originalPrice": 109.5,
+      "salePrice": 79.9,
+      "discountPercentage": 27,
+      "unitPrice": {
+        "price": 26.631,
+        "unit": "100g",
+        "formatted": "26,63 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/cokolada-milka_170_340.jpg"
+    },
+    {
+      "id": "tesco-11646185",
+      "store": "tesco",
+      "title": "Cokolada Milka",
+      "category": "sweets_snacks",
+      "originalPrice": 59.2,
+      "salePrice": 34.9,
+      "discountPercentage": 41,
+      "unitPrice": {
+        "price": 38.781,
+        "unit": "100g",
+        "formatted": "38,78 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/cokolada-milka_170_340.jpg"
+    },
+    {
+      "id": "billa-11599481",
+      "store": "billa",
+      "title": "Nutella",
+      "category": "sweets_snacks",
+      "salePrice": 219.9,
+      "unitPrice": {
+        "price": 21.991,
+        "unit": "100g",
+        "formatted": "21,99 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/nutella_170_340.jpg"
+    },
+    {
+      "id": "tesco-11691308",
+      "store": "tesco",
+      "title": "Cokolada Studentska Pecet Orion",
+      "category": "sweets_snacks",
+      "originalPrice": 59.8,
+      "salePrice": 29.9,
+      "discountPercentage": 50,
+      "unitPrice": {
+        "price": 33.221,
+        "unit": "100g",
+        "formatted": "33,22 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/cokolada-studentska-pecet-orion_170_340.jpg"
+    },
+    {
+      "id": "penny-11735309",
+      "store": "penny",
+      "title": "Chipsy Bohemia Chips",
+      "category": "sweets_snacks",
+      "salePrice": 34.9,
+      "unitPrice": {
+        "price": 13.961,
+        "unit": "100g",
+        "formatted": "13,96 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-bohemia-chips_170_340.jpg"
+    },
+    {
+      "id": "billa-11728631",
+      "store": "billa",
+      "title": "Chipsy Bohemia Chips",
+      "category": "sweets_snacks",
+      "salePrice": 39.9,
+      "unitPrice": {
+        "price": 17.351,
+        "unit": "100g",
+        "formatted": "17,35 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-bohemia-chips_170_340.jpg"
+    },
+    {
+      "id": "lidl-11749541",
+      "store": "lidl",
+      "title": "Chipsy Bohemia Chips",
+      "category": "sweets_snacks",
+      "salePrice": 49.9,
+      "unitPrice": {
+        "price": 19.961,
+        "unit": "100g",
+        "formatted": "19,96 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-bohemia-chips_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721098",
+      "store": "kaufland",
+      "title": "Chipsy Bohemia Chips",
+      "category": "sweets_snacks",
+      "salePrice": 29.9,
+      "unitPrice": {
+        "price": 23.001,
+        "unit": "100g",
+        "formatted": "23,00 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Kaufland Card",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-bohemia-chips_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721089",
+      "store": "kaufland",
+      "title": "Chipsy Bohemia Chips",
+      "category": "sweets_snacks",
+      "salePrice": 31.9,
+      "unitPrice": {
+        "price": 24.541,
+        "unit": "100g",
+        "formatted": "24,54 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-bohemia-chips_170_340.jpg"
+    },
+    {
+      "id": "billa-11600558",
+      "store": "billa",
+      "title": "Chipsy Bohemia Chips",
+      "category": "sweets_snacks",
+      "salePrice": 37.9,
+      "unitPrice": {
+        "price": 29.151,
+        "unit": "100g",
+        "formatted": "29,15 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-bohemia-chips_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722316",
+      "store": "kaufland",
+      "title": "Susenky Biscoff Lotus",
+      "category": "sweets_snacks",
+      "salePrice": 29.9,
+      "unitPrice": {
+        "price": 14.951,
+        "unit": "100g",
+        "formatted": "14,95 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/susenky-biscoff-lotus_170_340.jpg"
+    },
+    {
+      "id": "billa-11534405",
+      "store": "billa",
+      "title": "Medovnik Original",
+      "category": "sweets_snacks",
+      "originalPrice": 296.1,
+      "salePrice": 159.9,
+      "discountPercentage": 46,
+      "unitPrice": {
+        "price": 18.811,
+        "unit": "100g",
+        "formatted": "18,81 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Billa Club",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/medovnik-original_170_340.jpg"
+    },
+    {
+      "id": "tesco-11649716",
+      "store": "tesco",
+      "title": "Cokolada Excellence Lindt",
+      "category": "sweets_snacks",
+      "originalPrice": 128.9,
+      "salePrice": 79.9,
+      "discountPercentage": 38,
+      "unitPrice": {
+        "price": 79.901,
+        "unit": "100g",
+        "formatted": "79,90 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/cokolada-excellence-lindt_170_340.jpg"
+    },
+    {
+      "id": "albert-11407140",
+      "store": "albert",
+      "title": "Cokolada Excellence Lindt",
+      "category": "sweets_snacks",
+      "originalPrice": 109.5,
+      "salePrice": 79.9,
+      "discountPercentage": 27,
+      "unitPrice": {
+        "price": 79.901,
+        "unit": "100g",
+        "formatted": "79,90 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/cokolada-excellence-lindt_170_340.jpg"
+    },
+    {
+      "id": "lidl-11749607",
+      "store": "lidl",
+      "title": "Chipsy Lays",
+      "category": "sweets_snacks",
+      "salePrice": 49.9,
+      "unitPrice": {
+        "price": 19.961,
+        "unit": "100g",
+        "formatted": "19,96 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-lays_170_340.jpg"
+    },
+    {
+      "id": "billa-11599256",
+      "store": "billa",
+      "title": "Chipsy Lays",
+      "category": "sweets_snacks",
+      "salePrice": 38.9,
+      "unitPrice": {
+        "price": 35.361,
+        "unit": "100g",
+        "formatted": "35,36 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-lays_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722310",
+      "store": "kaufland",
+      "title": "Tycinka Margot Orion",
+      "category": "sweets_snacks",
+      "salePrice": 12.9,
+      "unitPrice": {
+        "price": 16.121,
+        "unit": "100g",
+        "formatted": "16,12 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/tycinka-margot-orion_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722301",
+      "store": "kaufland",
+      "title": "Susenky Bebe Dobre Rano Opavia",
+      "category": "sweets_snacks",
+      "salePrice": 9.9,
+      "unitPrice": {
+        "price": 19.801,
+        "unit": "100g",
+        "formatted": "19,80 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/susenky-bebe-dobre-rano-opavia_170_340.jpg"
+    },
+    {
+      "id": "billa-11728967",
+      "store": "billa",
+      "title": "Susenky Bebe Dobre Rano Opavia",
+      "category": "sweets_snacks",
+      "salePrice": 13.9,
+      "unitPrice": {
+        "price": 27.801,
+        "unit": "100g",
+        "formatted": "27,80 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/susenky-bebe-dobre-rano-opavia_170_340.jpg"
+    },
+    {
+      "id": "penny-11736122",
+      "store": "penny",
+      "title": "Oplatky Horalky Sedita",
+      "category": "sweets_snacks",
+      "originalPrice": 18.9,
+      "salePrice": 11.9,
+      "discountPercentage": 37,
+      "unitPrice": {
+        "price": 23.801,
+        "unit": "100g",
+        "formatted": "23,80 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/oplatky-horalky-sedita_170_340.jpg"
+    },
+    {
+      "id": "tesco-11641433",
+      "store": "tesco",
+      "title": "Dort Marlenka",
+      "category": "sweets_snacks",
+      "originalPrice": 299.9,
+      "salePrice": 239.9,
+      "discountPercentage": 20,
+      "unitPrice": {
+        "price": 29.991,
+        "unit": "100g",
+        "formatted": "29,99 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/dort-marlenka_170_340.jpg"
+    },
+    {
+      "id": "penny-11736683",
+      "store": "penny",
+      "title": "Cokokrem Arasidovy Nugeta Orion",
+      "category": "sweets_snacks",
+      "originalPrice": 99.8,
+      "salePrice": 54.9,
+      "discountPercentage": 45,
+      "unitPrice": {
+        "price": 16.151,
+        "unit": "100g",
+        "formatted": "16,15 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/cokokrem-arasidovy-nugeta-orion_170_340.jpg"
+    },
+    {
+      "id": "billa-11728640",
+      "store": "billa",
+      "title": "Chipsy Pringles Tubus",
+      "category": "sweets_snacks",
+      "salePrice": 54.9,
+      "unitPrice": {
+        "price": 33.271,
+        "unit": "100g",
+        "formatted": "33,27 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-pringles-tubus_170_340.jpg"
+    },
+    {
+      "id": "penny-11735684",
+      "store": "penny",
+      "title": "Chipsy Pringles Tubus",
+      "category": "sweets_snacks",
+      "salePrice": 59.9,
+      "unitPrice": {
+        "price": 36.301,
+        "unit": "100g",
+        "formatted": "36,30 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-pringles-tubus_170_340.jpg"
+    },
+    {
+      "id": "lidl-11749616",
+      "store": "lidl",
+      "title": "Chipsy Pringles Tubus",
+      "category": "sweets_snacks",
+      "salePrice": 59.9,
+      "unitPrice": {
+        "price": 36.301,
+        "unit": "100g",
+        "formatted": "36,30 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/chipsy-pringles-tubus_170_340.jpg"
+    },
+    {
+      "id": "penny-11736284",
+      "store": "penny",
+      "title": "Pizza Mrazena Ristorante Dr Oetker",
+      "category": "frozen",
+      "salePrice": 49.9,
+      "unitPrice": {
+        "price": 14.681,
+        "unit": "100g",
+        "formatted": "14,68 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pizza-mrazena-ristorante-dr-oetker_170_340.jpg"
+    },
+    {
+      "id": "lidl-11749463",
+      "store": "lidl",
+      "title": "Pizza Mrazena Ristorante Dr Oetker",
+      "category": "frozen",
+      "salePrice": 49.9,
+      "unitPrice": {
+        "price": 14.681,
+        "unit": "100g",
+        "formatted": "14,68 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Lidl Plus",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pizza-mrazena-ristorante-dr-oetker_170_340.jpg"
+    },
+    {
+      "id": "lidl-11749475",
+      "store": "lidl",
+      "title": "Pizza Mrazena Ristorante Dr Oetker",
+      "category": "frozen",
+      "salePrice": 54.9,
+      "unitPrice": {
+        "price": 16.151,
+        "unit": "100g",
+        "formatted": "16,15 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pizza-mrazena-ristorante-dr-oetker_170_340.jpg"
+    },
+    {
+      "id": "tesco-11593898",
+      "store": "tesco",
+      "title": "Zmrzlina V Kelimku Haagen Dazs",
+      "category": "frozen",
+      "originalPrice": 183.2,
+      "salePrice": 109.9,
+      "discountPercentage": 40,
+      "unitPrice": {
+        "price": 23.891,
+        "unit": "l",
+        "formatted": "23,89 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-v-kelimku-haagen-dazs_170_340.jpg"
+    },
+    {
+      "id": "billa-11533496",
+      "store": "billa",
+      "title": "Zmrzlina V Kelimku Haagen Dazs",
+      "category": "frozen",
+      "salePrice": 129.9,
+      "unitPrice": {
+        "price": 30.931,
+        "unit": "l",
+        "formatted": "30,93 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-v-kelimku-haagen-dazs_170_340.jpg"
+    },
+    {
+      "id": "albert-11567030",
+      "store": "albert",
+      "title": "Zmrzlina Ve Vanicce Carte Dor Algida",
+      "category": "frozen",
+      "originalPrice": 183.5,
+      "salePrice": 89.9,
+      "discountPercentage": 51,
+      "unitPrice": {
+        "price": 8.991,
+        "unit": "l",
+        "formatted": "8,99 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-ve-vanicce-carte-dor-algida_170_340.jpg"
+    },
+    {
+      "id": "tesco-11663972",
+      "store": "tesco",
+      "title": "Zmrzlina Ve Vanicce Carte Dor Algida",
+      "category": "frozen",
+      "originalPrice": 183.5,
+      "salePrice": 89.9,
+      "discountPercentage": 51,
+      "unitPrice": {
+        "price": 11.991,
+        "unit": "l",
+        "formatted": "11,99 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-ve-vanicce-carte-dor-algida_170_340.jpg"
+    },
+    {
+      "id": "penny-11735381",
+      "store": "penny",
+      "title": "Zmrzlina Ve Vanicce Carte Dor Algida",
+      "category": "frozen",
+      "salePrice": 89.9,
+      "unitPrice": {
+        "price": 6.921,
+        "unit": "l",
+        "formatted": "6,92 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-ve-vanicce-carte-dor-algida_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11720924",
+      "store": "kaufland",
+      "title": "Zmrzlina Ve Vanicce Carte Dor Algida",
+      "category": "frozen",
+      "salePrice": 99.9,
+      "unitPrice": {
+        "price": 9.991,
+        "unit": "l",
+        "formatted": "9,99 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-ve-vanicce-carte-dor-algida_170_340.jpg"
+    },
+    {
+      "id": "billa-11533607",
+      "store": "billa",
+      "title": "Zmrzlina Ve Vanicce Carte Dor Algida",
+      "category": "frozen",
+      "salePrice": 94.9,
+      "unitPrice": {
+        "price": 12.651,
+        "unit": "l",
+        "formatted": "12,65 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-ve-vanicce-carte-dor-algida_170_340.jpg"
+    },
+    {
+      "id": "billa-11533526",
+      "store": "billa",
+      "title": "Zmrzlina V Kelimku Manhattan Nestle",
+      "category": "frozen",
+      "salePrice": 99.9,
+      "unitPrice": {
+        "price": 7.141,
+        "unit": "l",
+        "formatted": "7,14 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-v-kelimku-manhattan-nestle_170_340.jpg"
+    },
+    {
+      "id": "albert-11567018",
+      "store": "albert",
+      "title": "Nanuk Magnum Algida",
+      "category": "frozen",
+      "originalPrice": 193.4,
+      "salePrice": 119.9,
+      "discountPercentage": 38,
+      "unitPrice": {
+        "price": 36.331,
+        "unit": "l",
+        "formatted": "36,33 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/nanuk-magnum-algida_170_340.jpg"
+    },
+    {
+      "id": "albert-11567072",
+      "store": "albert",
+      "title": "Nanuk Misa",
+      "category": "frozen",
+      "originalPrice": 109.6,
+      "salePrice": 89.9,
+      "discountPercentage": 18,
+      "unitPrice": {
+        "price": 27.241,
+        "unit": "l",
+        "formatted": "27,24 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/nanuk-misa_170_340.jpg"
+    },
+    {
+      "id": "penny-11736215",
+      "store": "penny",
+      "title": "Nanuk Misa",
+      "category": "frozen",
+      "originalPrice": 22.6,
+      "salePrice": 12.9,
+      "discountPercentage": 43,
+      "unitPrice": {
+        "price": 23.451,
+        "unit": "l",
+        "formatted": "23,45 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/nanuk-misa_170_340.jpg"
+    },
+    {
+      "id": "albert-11567045",
+      "store": "albert",
+      "title": "Zmrzlina V Kelimku Ben Jerrys",
+      "category": "frozen",
+      "originalPrice": 241.2,
+      "salePrice": 139.9,
+      "discountPercentage": 42,
+      "unitPrice": {
+        "price": 30.091,
+        "unit": "l",
+        "formatted": "30,09 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-v-kelimku-ben-jerrys_170_340.jpg"
+    },
+    {
+      "id": "billa-11533511",
+      "store": "billa",
+      "title": "Zmrzlina V Kelimku Ben Jerrys",
+      "category": "frozen",
+      "salePrice": 159.9,
+      "unitPrice": {
+        "price": 34.391,
+        "unit": "l",
+        "formatted": "34,39 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-v-kelimku-ben-jerrys_170_340.jpg"
+    },
+    {
+      "id": "penny-11736404",
+      "store": "penny",
+      "title": "Rybi File Mrazene Nowaco",
+      "category": "frozen",
+      "originalPrice": 99.9,
+      "salePrice": 69.9,
+      "discountPercentage": 30,
+      "unitPrice": {
+        "price": 23.301,
+        "unit": "100g",
+        "formatted": "23,30 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/rybi-file-mrazene-nowaco_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11723135",
+      "store": "kaufland",
+      "title": "File Z Aljasky Mrazene Nowaco",
+      "category": "frozen",
+      "salePrice": 82.9,
+      "unitPrice": {
+        "price": 20.731,
+        "unit": "100g",
+        "formatted": "20,73 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/file-z-aljasky-mrazene-nowaco_170_340.jpg"
+    },
+    {
+      "id": "albert-11567054",
+      "store": "albert",
+      "title": "Zmrzlina V Kelimku Magnum Algida",
+      "category": "frozen",
+      "originalPrice": 195.9,
+      "salePrice": 99.9,
+      "discountPercentage": 49,
+      "unitPrice": {
+        "price": 22.701,
+        "unit": "l",
+        "formatted": "22,70 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-v-kelimku-magnum-algida_170_340.jpg"
+    },
+    {
+      "id": "billa-11533592",
+      "store": "billa",
+      "title": "Zmrzlina V Kelimku Magnum Algida",
+      "category": "frozen",
+      "salePrice": 119.9,
+      "unitPrice": {
+        "price": 27.251,
+        "unit": "l",
+        "formatted": "27,25 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/zmrzlina-v-kelimku-magnum-algida_170_340.jpg"
+    },
+    {
+      "id": "tesco-11593907",
+      "store": "tesco",
+      "title": "Syr Obalovany Mrazeny Nowaco",
+      "category": "frozen",
+      "originalPrice": 79.2,
+      "salePrice": 49.9,
+      "discountPercentage": 37,
+      "unitPrice": {
+        "price": 24.951,
+        "unit": "100g",
+        "formatted": "24,95 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/syr-obalovany-mrazeny-nowaco_170_340.jpg"
+    },
+    {
+      "id": "penny-11736449",
+      "store": "penny",
+      "title": "Testoviny Plnene Mrazene Pelmeni Povar",
+      "category": "frozen",
+      "originalPrice": 49.9,
+      "salePrice": 34.9,
+      "discountPercentage": 30,
+      "unitPrice": {
+        "price": 8.721,
+        "unit": "100g",
+        "formatted": "8,72 Kč / 100 g"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/testoviny-plnene-mrazene-pelmeni-povar_170_340.jpg"
+    },
+    {
+      "id": "tesco-11650241",
+      "store": "tesco",
+      "title": "Kureci Stripsy Mrazene Nowaco",
+      "category": "frozen",
+      "originalPrice": 144.5,
+      "salePrice": 119.9,
+      "discountPercentage": 17,
+      "unitPrice": {
+        "price": 239.801,
+        "unit": "kg",
+        "formatted": "239,80 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kureci-stripsy-mrazene-nowaco_170_340.jpg"
+    },
+    {
+      "id": "penny-11736278",
+      "store": "penny",
+      "title": "Kureci Stripsy Mrazene Nowaco",
+      "category": "frozen",
+      "originalPrice": 129.7,
+      "salePrice": 99.9,
+      "discountPercentage": 23,
+      "unitPrice": {
+        "price": 199.801,
+        "unit": "kg",
+        "formatted": "199,80 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kureci-stripsy-mrazene-nowaco_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722739",
+      "store": "kaufland",
+      "title": "Kureci Stripsy Mrazene Nowaco",
+      "category": "frozen",
+      "salePrice": 99.9,
+      "unitPrice": {
+        "price": 199.801,
+        "unit": "kg",
+        "formatted": "199,80 Kč / 1 kg"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/kureci-stripsy-mrazene-nowaco_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721335",
+      "store": "kaufland",
+      "title": "Prostredek Na Nadobi Jar",
+      "category": "drugstore_home",
+      "salePrice": 139.9,
+      "unitPrice": {
+        "price": 77.721,
+        "unit": "l",
+        "formatted": "77,72 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/prostredek-na-nadobi-jar_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721332",
+      "store": "kaufland",
+      "title": "Toaletni Papir 3vrstvy Harmony",
+      "category": "drugstore_home",
+      "salePrice": 109.9,
+      "unitPrice": {
+        "price": 4.581,
+        "unit": "100g",
+        "formatted": "4,58 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Kaufland Card",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/toaletni-papir-3vrstvy-harmony_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721254",
+      "store": "kaufland",
+      "title": "Praci Prasek Ariel",
+      "category": "drugstore_home",
+      "salePrice": 379.9,
+      "unitPrice": {
+        "price": 4.751,
+        "unit": "100g",
+        "formatted": "4,75 Kč / 1 dávka"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/praci-prasek-ariel_170_340.jpg"
+    },
+    {
+      "id": "tesco-11504438",
+      "store": "tesco",
+      "title": "Avivaz Silan",
+      "category": "drugstore_home",
+      "originalPrice": 109.6,
+      "salePrice": 89.9,
+      "discountPercentage": 18,
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/avivaz-silan_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11722010",
+      "store": "kaufland",
+      "title": "Ustni Voda Listerine",
+      "category": "drugstore_home",
+      "salePrice": 84.9,
+      "unitPrice": {
+        "price": 16.981,
+        "unit": "l",
+        "formatted": "16,98 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/ustni-voda-listerine_170_340.jpg"
+    },
+    {
+      "id": "penny-11736335",
+      "store": "penny",
+      "title": "Praci Gel Persil",
+      "category": "drugstore_home",
+      "originalPrice": 317.5,
+      "salePrice": 269.9,
+      "discountPercentage": 15,
+      "unitPrice": {
+        "price": 5.401,
+        "unit": "100g",
+        "formatted": "5,40 Kč / 1 dávka"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/praci-gel-persil_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721521",
+      "store": "kaufland",
+      "title": "Praci Gel Persil",
+      "category": "drugstore_home",
+      "salePrice": 249.9,
+      "unitPrice": {
+        "price": 6.251,
+        "unit": "100g",
+        "formatted": "6,25 Kč / 1 dávka"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/praci-gel-persil_170_340.jpg"
+    },
+    {
+      "id": "tesco-11525345",
+      "store": "tesco",
+      "title": "Praci Gel Perwoll",
+      "category": "drugstore_home",
+      "originalPrice": 428.4,
+      "salePrice": 329.9,
+      "discountPercentage": 23,
+      "unitPrice": {
+        "price": 4.121,
+        "unit": "100g",
+        "formatted": "4,12 Kč / 1 dávka"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/praci-gel-perwoll_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721272",
+      "store": "kaufland",
+      "title": "Praci Gel Perwoll",
+      "category": "drugstore_home",
+      "salePrice": 279.9,
+      "unitPrice": {
+        "price": 3.731,
+        "unit": "100g",
+        "formatted": "3,73 Kč / 1 dávka"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/praci-gel-perwoll_170_340.jpg"
+    },
+    {
+      "id": "tesco-11691434",
+      "store": "tesco",
+      "title": "Avivaz Lenor",
+      "category": "drugstore_home",
+      "originalPrice": 138.8,
+      "salePrice": 99.9,
+      "discountPercentage": 28,
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/avivaz-lenor_170_340.jpg"
+    },
+    {
+      "id": "lidl-11750717",
+      "store": "lidl",
+      "title": "Avivaz Lenor",
+      "category": "drugstore_home",
+      "salePrice": 159.9,
+      "unitPrice": {
+        "price": 60.341,
+        "unit": "l",
+        "formatted": "60,34 Kč / 1 l"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/avivaz-lenor_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721305",
+      "store": "kaufland",
+      "title": "Toaletni Papir 3vrstvy Tento",
+      "category": "drugstore_home",
+      "salePrice": 99.9,
+      "unitPrice": {
+        "price": 6.241,
+        "unit": "100g",
+        "formatted": "6,24 Kč / 1 ks"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/toaletni-papir-3vrstvy-tento_170_340.jpg"
+    },
+    {
+      "id": "kaufland-11721257",
+      "store": "kaufland",
+      "title": "Praci Gel Ariel",
+      "category": "drugstore_home",
+      "salePrice": 379.9,
+      "unitPrice": {
+        "price": 4.221,
+        "unit": "100g",
+        "formatted": "4,22 Kč / 1 dávka"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/praci-gel-ariel_170_340.jpg"
+    },
+    {
+      "id": "tesco-11533004",
+      "store": "tesco",
+      "title": "Cistic Wc Gelovy Domestos",
+      "category": "drugstore_home",
+      "originalPrice": 59.4,
+      "salePrice": 49.9,
+      "discountPercentage": 16,
+      "unitPrice": {
+        "price": 6.651,
+        "unit": "l",
+        "formatted": "6,65 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/cistic-wc-gelovy-domestos_170_340.jpg"
+    },
+    {
+      "id": "tesco-11675246",
+      "store": "tesco",
+      "title": "Pasty Na Zuby Elmex",
+      "category": "drugstore_home",
+      "originalPrice": 159,
+      "salePrice": 139.9,
+      "discountPercentage": 12,
+      "unitPrice": {
+        "price": 186.531,
+        "unit": "l",
+        "formatted": "186,53 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pasty-na-zuby-elmex_170_340.jpg"
+    },
+    {
+      "id": "penny-11736467",
+      "store": "penny",
+      "title": "Pasty Na Zuby Elmex",
+      "category": "drugstore_home",
+      "salePrice": 74.9,
+      "unitPrice": {
+        "price": 99.871,
+        "unit": "l",
+        "formatted": "99,87 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pasty-na-zuby-elmex_170_340.jpg"
+    },
+    {
+      "id": "billa-11735141",
+      "store": "billa",
+      "title": "Pasty Na Zuby Elmex",
+      "category": "drugstore_home",
+      "salePrice": 119.9,
+      "unitPrice": {
+        "price": 159.871,
+        "unit": "l",
+        "formatted": "159,87 Kč / 100 ml"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": false,
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/pasty-na-zuby-elmex_170_340.jpg"
+    },
+    {
+      "id": "tesco-11675213",
+      "store": "tesco",
+      "title": "Praci Gel Woolite",
+      "category": "drugstore_home",
+      "originalPrice": 218.3,
+      "salePrice": 189.9,
+      "discountPercentage": 13,
+      "unitPrice": {
+        "price": 4.221,
+        "unit": "100g",
+        "formatted": "4,22 Kč / 1 dávka"
+      },
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "clubCardRequired": true,
+      "clubCardName": "Clubcard",
+      "imageUrl": "https://img.kupi.cz/kupi/thumbs/praci-gel-woolite_170_340.jpg"
+    },
     {
       "id": "rohlik-01",
       "store": "rohlik",
